@@ -67,4 +67,4 @@ The `println` function takes in the string argument and writes that string into 
 
 ## Extras
 
-The `lantern` cli tool has some extra arguments you can pass through, most notably `--print-ast` and `--print-codegen`. Try running these with your Lantern file and see what you get!
+The `lantern` cli has some extra arguments you can pass through, most notably `--print-ast` and `--print-codegen`. Try running these with your Lantern file and see what you get!
