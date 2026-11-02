@@ -61,4 +61,10 @@ fun main() {
 
 Taking a closer look at the function definition, it uses the `fun` keyword, a name, and a list of parameters. In this case, the name of our function is `main` and it takes no parameters. If there were parameters, they would go inside the parentheses `()`. We begin the function body with a pair of brackets `{}`. These brackets must contain all statements that the function will execute, which in this case is a single line.
 
-Looking into the function body itself, you will see what's called a *function call*: an identifier (name) followed by parentheses. We call the `println` function and pass a string argument inside the parentheses. Finally, the expression is ended with a semicolon. In Lantern, most statements must end with a semicolon (similar to other C-like languages).
+Looking into the function body itself, you will see what's called a *function call*: an identifier (name) followed by parentheses. We call the `println` function and pass a string argument, `"Hello, World!"`. Finally, the expression is ended with a semicolon. In Lantern, most statements must end with a semicolon (similar to other C-like languages).
+
+The `println` function takes in the string argument and writes that string into the standard output, which you see in your console output.
+
+## Extras
+
+The `lantern` cli tool has some extra arguments you can pass through, most notably `--print-ast` and `--print-codegen`. Try running these with your Lantern file and see what you get!
