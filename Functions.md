@@ -219,6 +219,6 @@ fun main() {
 // prints `integer: 10`
 ```
 
-As of writing, lambdas is Lantern are currently *closed*. That is, they have no closure over their environment.
+As of writing, lambdas in Lantern are currently *closed*. That is, they have no closure over their environment.
 This means they act similar to functions: they cannot reference variables defined outside of the lambda body.
 Don't worry, this is a planned feature.
