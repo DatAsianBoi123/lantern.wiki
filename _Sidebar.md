@@ -8,3 +8,7 @@
 [Functions](Functions)
 
 [Conditionals and Loops](Conditionals-and-Loops)
+
+---
+
+[Standard Library](Standard-Library)
