@@ -65,6 +65,23 @@ Looking into the function body itself, you will see what's called a *function ca
 
 The `println` function takes in the string argument and writes that string into the standard output, which you see in your console output.
 
+## User Input
+
+We can take user input using the builtin `input` function, which gives us back what the user typed in their terminal. Here, we store it in a variable and print it.
+This guide will cover functions and variables more in depth later, so don't worry if the syntax looks unfamiliar.
+
+```la
+using std{};
+
+fun main() {
+  val name = input();
+
+  print("Hello ");
+  print(name);
+  println("!");
+}
+```
+
 ## Extras
 
 The `lantern` cli has some extra arguments you can pass through, most notably `--print-ast` and `--print-codegen`. Try running these with your Lantern file and see what you get!
