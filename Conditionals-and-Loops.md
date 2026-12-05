@@ -148,7 +148,7 @@ fun main() {
   val i = 0;
   while (i <= 10) {
     // the % operator computes the modulus of two numbers, or the remainder of the two numbers
-    // this condition tests if the modulus of if and 2 is 1, meaning it's an odd number
+    // this condition tests if the modulus of i and 2 is 1, meaning it's an odd number
     if (i % 2 == 1) {
       // we still have to have this addition here since the other one is skipped
       i += 1;
