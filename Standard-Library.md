@@ -50,7 +50,7 @@ Returns the absolute value of a float.
 
 Returns the maximum value of two floats.
 
-### `float.min(self: float) -> float`
+### `float.min(self: float, other: float) -> float`
 
 Returns the minimum value of two floats.
 
